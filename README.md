@@ -1,0 +1,1 @@
+# 6.Regressiya-va-klassifikatsiya-bilan-ishlash
